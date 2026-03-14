@@ -1,0 +1,122 @@
+body {
+    color: orange;
+    background-color: black;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 36px;
+    font-size: 20px;
+}
+
+a {
+    color: orange;
+    text-decoration: none;
+}
+
+img {
+    width: 850px;
+    height: 200px;
+}
+
+.center {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+
+h2 {
+    color: orange;
+    font-family:'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 36px;
+    font-size: 20px;
+}
+
+p {
+    color: rgb(233, 192, 116);
+    font-family:'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 36px;
+    font-size: 15px;
+    margin-top: -80px;
+}
+
+h2 {
+    color: orange;
+    font-family:'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 36px;
+    font-size: 20px;
+    margin-top: -50px;
+}
+
+p {
+    color: rgb(233, 192, 116);
+    font-family:'Courier New', Courier, monospace; 
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 36px;
+    font-size: 15px;
+    margin-top: -80px;
+}
+
+.foto1 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto2 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto3 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto4 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto5 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto6 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto7 {
+    width: 800px;
+    height: 500px;
+}
+
+.foto8 {
+    width: 800px;
+    height: 500px;
+}
